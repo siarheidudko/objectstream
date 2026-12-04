@@ -1,3 +1,8 @@
+# 4.0.62 / 2026-12-04
+
+### :tada: Enhancements
+- Updated dependencies: globals, prettier
+
 # 4.0.61 / 2026-11-27
 
 ### :tada: Enhancements
