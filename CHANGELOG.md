@@ -1,3 +1,8 @@
+# 4.0.63 / 2026-12-11
+
+### :tada: Enhancements
+- Updated dependencies: eslint, typescript-eslint
+
 # 4.0.62 / 2026-12-04
 
 ### :tada: Enhancements
