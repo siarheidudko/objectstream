@@ -1,3 +1,9 @@
+# 4.0.66 / 2026-12-26
+
+### :tada: Enhancements
+- Updated dependencies, closing the known vulnerabilities in the development tools
+- Added CodeQL analysis
+
 # 4.0.65 / 2026-12-25
 
 ### :tada: Enhancements
