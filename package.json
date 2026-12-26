@@ -1,6 +1,6 @@
 {
   "name": "@sergdudko/objectstream",
-  "version": "4.0.65",
+  "version": "4.0.66",
   "description": "Creates a stream to convert json from string or convert json to string.",
   "type": "module",
   "main": "./dist/cjs/index.js",
@@ -96,5 +96,11 @@
   },
   "directories": {
     "test": "./test/"
+  },
+  "overrides": {
+    "nyc": {
+      "glob": "^15.0.10",
+      "minimatch": "^11.0.10"
+    }
   }
 }
